@@ -16,7 +16,7 @@
 
 ## About me
 
-Hi! I'm **Iris Akela** — a goat furry with a soft spot for cozy aesthetics, creative projects, and making little corners of the internet feel like home.
+Hi! I'm **Iris Akela** a goat furry with a soft spot for cozy aesthetics, creative projects, and making little corners of the internet feel like home.
 
 I enjoy building things, experimenting with web design, and turning ideas into projects.
 
