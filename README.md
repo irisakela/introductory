@@ -43,20 +43,6 @@ I enjoy building things, experimenting with web design, and turning ideas into p
 
 </div>
 
-## Current project
-
-### Iris Akela — Personal Website
-
-A pastel-themed home on the web featuring:
-
-- Character introduction
-- Personal blog and journal
-- Discord community integration
-- Private administrator dashboard
-- Customizable themes and settings
-
-Built with Next.js, React, TypeScript and Tailwind CSS.
-
 ## Find me
 
 <div align="center">
